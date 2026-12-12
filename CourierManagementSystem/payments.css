@@ -1,0 +1,185 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #101827;
+    color: #e2e8f0;
+}
+
+.payment-container {
+    max-width: 1400px;
+    margin: auto;
+    padding: 35px;
+}
+
+.page-header {
+    background: #1b2638;
+    border-left: 5px solid #38bdf8;
+    padding: 25px 30px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.page-header h1 {
+    margin: 0;
+    font-size: 29px;
+    color: #f8fafc;
+}
+
+.page-header p {
+    color: #94a3b8;
+    margin-bottom: 0;
+}
+
+.form-card,
+.records-card {
+    background: #1b2638;
+    border: 1px solid #2c3b50;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: #f1f5f9;
+    font-size: 21px;
+    margin-top: 0;
+    margin-bottom: 22px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    color: #cbd5e1;
+    margin-bottom: 9px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+input,
+select {
+    width: 100%;
+    max-width: 550px;
+    padding: 13px;
+    background: #101827;
+    color: #e2e8f0;
+    border: 1px solid #3b506b;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus,
+select:focus {
+    border-color: #38bdf8;
+}
+
+select option {
+    background: #1b2638;
+    color: white;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 13px 25px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #0e7490;
+}
+
+.message {
+    background: #263b50;
+    color: #7dd3fc;
+    padding: 12px;
+    border-radius: 7px;
+    margin-bottom: 20px;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+th {
+    background: #26364d;
+    color: #e2e8f0;
+    padding: 15px;
+    text-align: left;
+    font-size: 14px;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #2c3b50;
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+tbody tr:hover {
+    background: #243247;
+}
+
+.status {
+    color: #7dd3fc;
+    font-weight: 600;
+}
+
+.receipt-link {
+    display: inline-block;
+    background: #263b55;
+    color: #7dd3fc;
+    padding: 9px 13px;
+    border-radius: 6px;
+    text-decoration: none;
+    border: 1px solid #3b506b;
+}
+
+.receipt-link:hover {
+    background: #0e7490;
+    color: white;
+}
+
+.back-link {
+    display: inline-block;
+    background: #26364d;
+    color: #e2e8f0;
+    padding: 12px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    border: 1px solid #3b506b;
+}
+
+.back-link:hover {
+    background: #0e7490;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    .payment-container {
+        padding: 15px;
+    }
+
+    .page-header h1 {
+        font-size: 23px;
+    }
+}
